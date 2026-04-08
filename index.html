@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>welcome to new foundedland</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        body {
+            background-image: url('/j.jpg');
+        }
+
+
+        h2 {
+            line-height: 1.4;
+        }
+
+
+        .ayo {
+            color: #f8f9fa;
+            align-items: center;
+            padding-left: 150px;
+            padding-right: 150px;
+        }
+
+        .back-to-top {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: white;
+            color: #4a7c9d;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            z-index: 1000;
+            transition: all 0.3s ease;
+        }
+
+        .back-to-top:hover {
+            background: #f8f9fa;
+            color: #335a73;
+        }
+
+        .img-fluid:hover {
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- <nav class="navbar navbar-expand-lg bg-dark navbar-light px-lg-6">
+        <div class="container-fluid">
+            <a class="navbar-brand d-grid " href="#">
+                <img src="/IMAGE/map.png" alt="logo" width="35" class="me-2">
+               <h1>map</h1>
+            </a>
+        </div>
+
+            <div class="">
+                <a href="" class="fw-bold">EN|FN</a>
+            </div>
+            <div class="">
+                <a href="" class="  fw-bold">plan & book</a>
+            </div>
+            <div class="">
+                <a href="" class=" fw-bold">search</a>
+            </div>
+        </div>
+    </nav> -->
+
+    <nav class="ayo border-bottom border-white" data-bs-toggle="toggle">
+        <div class="container-fluid text-white  py-3  nav-item-hover" data-bs-toggle="toggle">
+            <div class=" row align-items-center">
+
+                <div class="col-4 d-flex justify-content-center gap-4 nav-item-hover">
+
+                    <div class="text-center small nav-item-hover"><i class="bi bi-geo-alt"></i>
+                        <a href="https://www.newfoundlandlabrador.com/getting-here-and-around/interactive-map"><img
+                                src="/map.png" alt="logo" width="35" class="px-2 py-2"
+                                href="https://www.newfoundlandlabrador.com/getting-here-and-around/interactive-map">
+                        </a><br>Map
+                    </div>
+                    <div class="text-center small d-grid" nav-item-hover><i class="bi bi-map"></i>
+                        <img src="/Gemini_Generated_Image_jp14e2jp14e2jp14-removebg-preview.png" alt="logo"
+                            width="40" class="py-2 px-1">Itineraries
+                    </div>
+                    <div class="text-center small nav-item-hover"><i class=""></i>
+                        <img src="/play.png" alt="logo" width="35" class="px-1 py-2 "><br>Get Inspired
+                    </div>
+                </div>
+
+                <div class="col-4 text-center nav-item-hover ">
+                    <img src="/logo.png" alt="Newfoundland & Labrador" style="max-height: 80px;">
+                </div>
+
+                <div class="col-4 d-flex justify-content-center align-items-center gap-4">
+                    <div class=" text-center smalld">EN | FR <i class="bi bi-map"></i> </div>
+                    <div class="text-center small"><i class="bi bi-calendar-check"></i>
+                        <img src="/calender.png" alt="logo" width="35" class="px-1 py-2 ">
+                        <br>Plan & Book
+                    </div>
+
+                    <div class="text-center small nav-item-hover p-2" role="button" data-bs-toggle="offcanvas"
+                        data-bs-target="#searchOffcanvas">
+
+                        <img src="/serarch.png" alt="Search" width="35" class="px-1 py-2">
+
+                        <div class="text-uppercase" style="font-size: 0.75rem; letter-spacing: 1px;">Search</div>
+                    </div>
+
+                    <div class="offcanvas offcanvas-top h-auto border-0" tabindex="-1" id="searchOffcanvas"
+                        style="background-color: rgba(240, 240, 240, 0.98); min-height: 200px;">
+
+                        <div class="container-fluid d-flex justify-content-end p-3">
+                            <button type="button" class="btn-close fs-5" data-bs-dismiss="offcanvas"
+                                aria-label="Close"></button>
+                        </div>
+
+                        <div class="container pb-2">
+                            <div class="row justify-content-center">
+                                <div class="col-12 col-md-10 col-lg-8">
+
+                                    <div
+                                        class="d-flex align-items-center bg-white border border-secondary p-2 shadow-sm">
+
+                                        <span class="text-dark px-3 fw-light" style="white-space: nowrap;">I'm looking
+                                            for</span>
+
+                                        <div
+                                            class="input-group align-items-center border border-primary flex-grow-1 mx-2">
+                                            <span class="bg-transparent border-0 ps-3">
+                                                <i class="bi bi-search text-primary"></i>
+                                            </span>
+
+                                            <input type="text"
+                                                class="form-control border-0 shadow-none bg-transparent py-2"
+                                                placeholder="e.g. Battle Harbour">
+
+                                            <button class="btn border-0 text-primary pe-3" type="button">
+                                                <i class="bi bi-x-lg"></i>
+                                            </button>
+                                        </div>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <nav class="navbar navbar-expand-lg navbar-dark py-3 border-bottom border-white toggle " data-aos="fade-up">
+        <div class="container-fluid">
+            <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+                <ul class="navbar-nav gap-lg-5">
+                    <li class="nav-item"><a class="nav-link fw-bold text-white " href="#">Welcome Desk</a></li>
+                    <li class="nav-item"><a class="nav-link fw-bold text-white" href="#">Destinations</a></li>
+                    <li class="nav-item"><a class="nav-link fw-bold text-white" href="#">Things To Do</a></li>
+                    <li class="nav-item"><a class="nav-link fw-bold text-white" href="#">Trip Ideas</a></li>
+                    <li class="nav-item"><a class="nav-link fw-bold text-white" href="#">About This Place</a></li>
+                    <li class="nav-item"><a class="nav-link fw-bold text-white" href="#">Getting Here & Around</a></li>
+                    <li class="nav-item"><a class="nav-link fw-bold text-white" href="#">Travel Offers</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+
+
+
+    <section class="container-fluid my-2 my-5 pt-5 px-5 text-white ">
+        <div class="row justify-content-center my-5 ">
+            <div class="col-lg-12 py-5 px-5 my-5">
+                <h1 class="mb-5 ">What is it that <br>stays with you?
+                    <br> <button class="btn btn-primary text-white  my-0 fw-bold" style="bottom: 0;" type="button"
+                        data-bs-toggle="offcanvas" data-bs-target="#offcanvasTop" aria-controls="offcanvasTop ">
+                        Watch 'The Reason'
+                        <img src="/Gemini_Generated_Image_rx6bhtrx6bhtrx6b-removebg-preview.png" width="35">
+                    </button>
+                </h1>
+            </div>
+
+            <div class="offcanvas offcanvas-top h-100" tabindex="-1" id="offcanvasTop"
+                aria-labelledby="offcanvasTopLabel">
+                <div class="offcanvas-header">
+                    <h5 class="offcanvas-title" id="offcanvasTopLabel"></h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                </div>
+                <div class="offcanvas-body d-flex align-items-center">
+                    <div class="ratio ratio-16x9 mx-auto" style="max-width: 900px;">
+                        <iframe src="https://www.youtube.com/embed/wOdrWdLipug" title="YouTube video player"
+                            frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+    <section class="container-fluid py-5 my-5 fw-normal bg-white " data-aos="fade-up">
+        <div class="row justify-content-center mb-5">
+            <div class="col-lg-8">
+                <h2 class="fw-bold py-5 fs6" style="color: #4a7c9d;">
+                    There's no shortage of things to see and do while you're here.
+                    <span class="text-secondary fw-normal fs-4">And we're happy to help you plan. But our best advice
+                        for travellers? Take the scenic route when you can. Take someone up on an invitation. Or just
+                        take it all in. Ask anyone who's been here and they're likely to tell you the best part of their
+                        trip was something they could never have planned.</span>
+                </h2>
+            </div>
+        </div>
+
+        <section class="container-fluid my-5" data-aos="fade-up">
+            <div class="position-relative overflow-hidden rounded-1">
+
+                <img src="/submarquee-winter.webp" class="w-100 d-block img-fluid" alt="Winter Sports"
+                    style="min-height: 300px; object-fit: cover;">
+
+                <div class="position-absolute bottom-0 start-0 p-4 p-md-5">
+                    <h2 class="text-dark fw-light display-6 mb-0">Up your winter game.</h2>
+                </div>
+
+                <div class="position-absolute bottom-0 end-0">
+                    <a href="#" class="btn btn-primary px-4 py-3 d-flex align-items-center gap-2 rounded-0 border-0"
+                        style="background-color: #4382ac;">
+                        Experience Skiing, Snowmobiling & More
+                        <i class="bi bi-chevron-right"></i>
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+
+        <section class="container-fluid my-5" data-aos="fade-up">
+            <div class="position-relative overflow-hidden rounded-1">
+
+                <img src="/CFAsubmarqueeimage-1 (1).webp" class="w-100 d-block img-fluid" alt="Winter Sports"
+                    style="min-height: 300px; object-fit: cover;">
+
+                <div class="position-absolute bottom-0 start-0 p-3 p-md-1">
+                    <h2 class=" item fw-light display-6 mb-0  py-5 p-4 fs6 p-md-5">Every place has a story. This one's
+                        ours.</h2>
+                    <a href="#" class="btn btn-primary" style="background-color: #d12424;">
+                        Buy Ticket <img src="/Gemini_Generated_Image_rx6bhtrx6bhtrx6b-removebg-preview.png"
+                            width="35">
+                        <i class="bi bi-chevron-left"></i>
+                    </a>
+                </div>
+
+                <div class="position-absolute bottom-0 end-0">
+                    <a href="#" class="btn btn-primary px-4 py-3 d-flex align-items-center gap-2 rounded-0 border-0"
+                        style="background-color: #4382ac;">
+                        Experience Skiing, Snowmobiling & More
+                        <i class="bi bi-chevron-right"></i>
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <a href="#" class="back-to-top shadow-sm border text-decoration-none">
+            <i class="bi bi-arrow-up display-flex"></i> Back to top
+        </a>
+
+
+
+
+        <section class="container-fluid my-5 bg-white" data-aos="fade-up">
+            <div class="position-relative overflow-hidden rounded-1">
+
+                <img src="/marquee-whatelse.webp" class="w-100 d-block img-fluid" alt="Winter Sports"
+                    style="min-height: 300px; object-fit: cover;">
+
+                <div class="position-absolute bottom-0 start-0 p-3 p-md-1 ">
+                    <h2 class=" ayo display-6 mb-0  py-5 p-4 fs6 p-md-5 ">Get up close and personable with the
+                        Welcome Desk.</h2>
+                </div>
+
+                <div class="position-absolute bottom-0 end-0">
+                    <a href="#" class="btn btn-primary px-4 py-3 d-flex align-items-center gap-2 rounded-0 border-0"
+                        style="background-color: #cc7109;">
+                        Learn about icebergs,puffins, and whales
+                        <i class="bi bi-chevron-right"></i>
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+
+
+        <!-- <section class="container py-5" data-aos="fade-up">
+                <div class="row align-items-center gap-2">
+                    <div class="col-lg-6 position-relative">
+                        <div class="row g-0">
+                            <div class="col-6 position-relative destination-card" data-aos="fade-up">
+                            <a>
+                                <div class="destination-label position-absolute mt-5 text-white py-2">Gros Morne
+                                    National Park</div>
+                                <img src="/IMAGE/gros-morne-thumbnail.webp"
+                                    class="img-fluid w-100 h-100 object-fit-cover" alt="Gros Morne">
+
+                            </a>
+                            </div>
+
+                         <div class="col-6 position-relative destination-card" data-aos="fade-up">
+                            <div class="destination-label position-absolute mt-5 text-white py-2">St. John's</div>
+                            <img src="/IMAGE/st-johns-thumbnail.webp" class="img-fluid w-100 r" alt="St. John's">
+
+                            </div>
+                        
+                            <div class="col-6 position-relative destination-card">
+                            <a>
+                                <div class="destination-label position-absolute py-2 mt-5 text-white">Terra Nova
+                                    National Park</div>
+                                <img src="/IMAGE/terranova-thumbnail.webp"
+                                    class="img-fluid w-100 h-100 object-fit-cover" alt="Terra Nova">
+
+                            </a>
+
+                            </div>
+                            <div class="col-6 position-relative destination-card">
+                            <a>
+                                <div class="destination-label position-absolute  mt-5 text-white">Torngat Mountains
+                                    National Park</div>
+                                <img src="/IMAGE/torngats-thumbnail.webp" class="img-fluid w-100 h-100 object-fit-cover"
+                                    alt="Torngat Mountains">
+
+                            </a>
+                            </div>
+
+
+
+
+
+                            <div class="col-6 position-relative destination-card">
+                                <a>
+                                 <div class="destination-label position-absolute py-2 mt-5 text-white">Terra Nova
+                                    National Park</div>
+                                 <img src="/IMAGE/terranova-thumbnail.webp"
+                                    class="img-fluid w-100 h-100 object-fit-cover" alt="Terra Nova">
+
+                                </a>
+                            </div>
+                            <div class="col-6 position-relative destination-card">
+                                <a>
+                                 <div class="destination-label position-absolute  mt-5 text-white">Torngat Mountains
+                                    National Park</div>
+                                    <img src="/IMAGE/torngats-thumbnail.webp" class="img-fluid w-100 h-100 object-fit-cover"
+                                    alt="Torngat Mountains">
+
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section> -->
+
+        <section class="container py-5" data-aos="fade-up">
+            <div class="row align-items-center">
+
+                <div class="col-lg-6">
+                    <div class="row g-0">
+                        <div class="col-6 position-relative destination-card" data-aos="fade-up">
+                            <a href="#" class="d-block overflow-hidden">
+                                <div class="destination-label position-absolute p-3 text-white w-100"
+                                    style=" bottom: 0; ">
+                                    Gros Morne National Park
+                                </div>
+                                <img src="/gros-morne-thumbnail.webp" class="img-fluid w-100 object-fit-cover"
+                                    style="height: 200px;" alt="Gros Morne">
+                            </a>
+                        </div>
+
+                        <div class="col-6 position-relative destination-card" data-aos="fade-up">
+                            <a href="#" class="d-block overflow-hidden">
+                                <div class="destination-label position-absolute p-3 text-white w-100"
+                                    style=" bottom: 0;">
+                                    St. John's
+                                </div>
+                                <img src="/st-johns-thumbnail.webp" class="img-fluid w-100 object-fit-cover"
+                                    style="height: 200px;" alt="St. John's">
+                            </a>
+                        </div>
+
+                        <div class="col-6 position-relative destination-card" data-aos="fade-up">
+                            <a href="#" class="d-block overflow-hidden">
+                                <div class="destination-label position-absolute p-3 text-white w-100"
+                                    style=" bottom: 0; ">
+                                    Terra Nova
+                                </div>
+                                <img src="/terranova-thumbnail.webp" class="img-fluid w-100 object-fit-cover"
+                                    style="height: 200px;" alt="Terra Nova">
+                            </a>
+                        </div>
+
+                        <div class="col-6 position-relative destination-card" data-aos="fade-up">
+                            <a href="#" class="d-block overflow-hidden">
+                                <div class="destination-label position-absolute p-3 text-white w-100"
+                                    style=" bottom: 0;">
+                                    Torngat Mountains
+                                </div>
+                                <img src="/torngats-thumbnail.webp" class="img-fluid w-100 object-fit-cover"
+                                    style="height: 200px;" alt="Torngat Mountains">
+                            </a>
+                        </div>
+
+
+                        <div class="col-6 position-relative destination-card" data-aos="fade-up">
+                            <a href="#" class="d-block overflow-hidden">
+                                <div class="destination-label position-absolute p-3 text-white w-100"
+                                    style=" bottom: 0; ">
+                                    Terra Nova
+                                </div>
+                                <img src="/lanse-aux-meadows-thumbnail (1).webp"
+                                    class="img-fluid w-100 object-fit-cover" style="height: 200px;" alt="Terra Nova">
+                            </a>
+                        </div>
+
+                        <div class="col-6 position-relative destination-card" data-aos="fade-up">
+                            <a href="#" class="d-block overflow-hidden">
+                                <div class="destination-label position-absolute p-3 text-white w-100"
+                                    style=" bottom: 0;">
+                                    Torngat Mountains
+                                </div>
+                                <img src="/fogo-change-islands-thumbnail.webp"
+                                    class="img-fluid w-100 object-fit-cover" style="height: 200px;"
+                                    alt="Torngat Mountains">
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="col-lg-6 ps-lg-5 mt-5 mt-lg-0">
+                    <h2 class="fw-normal mb-4" style="color: #4a7c9d;">Our Destinations</h2>
+                    <p class="text-secondary lh-lg mb-5">
+                        There are places on this earth that continue to live inside of you long after you've travelled
+                        on. Places where you'll find yourself among the friendliest of unfamiliar faces, some of whom
+                        may
+                        become lifelong friends. Why not start your visit in one of our most popular places?
+                    </p>
+                    <a href="#"
+                        class="btn btn-outline-primary px-4 py-2 rounded-0 text-uppercase d-inline-flex align-items-center gap-2"
+                        style="border-color: #4a7c9d; color: #4a7c9d; font-size: 0.85rem; letter-spacing: 1px;">
+                        Explore All Destinations
+                        <i class="bi bi-chevron-right"></i>
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="container py-5" data-aos="fade-up">
+            <div class="row align-items-center">
+
+
+
+                <div class="col-lg-6 ps-lg-5 mt-5 mt-lg-0">
+                    <h2 class="fw-normal mb-4" style="color: #4a7c9d;">Our Destinations</h2>
+                    <p class="text-secondary lh-lg mb-5">
+                        There’s enough coastline wrapped around this place to stretch across Canada four times over. So
+                        whether you take a hike along ancient footpaths, pack a picnic and watch for whales, or head out
+                        to sea to hunt for icebergs, you’ll find it all comes standard with a great ocean view.
+                    </p>
+                    <a href="#"
+                        class="btn btn-outline-primary px-4 py-2 rounded-0 text-uppercase d-inline-flex align-items-center gap-2"
+                        style="border-color: #4a7c9d; color: #4a7c9d; font-size: 0.85rem; letter-spacing: 1px;">
+                        Explore All Things To do
+                        <i class="bi bi-chevron-right"></i>
+                    </a>
+                </div>
+
+                <div class="col-lg-6">
+                    <div class="row g-0">
+                        <div class="col-6 position-relative destination-card" data-aos="fade-up">
+                            <a href="#" class="d-block overflow-hidden">
+                                <div class="destination-label position-absolute p-3 text-white w-100"
+                                    style=" bottom: 0; ">
+                                    iceberg viewing
+                                </div>
+                                <img src="/imge/iceberg-viewing-thumbnail.webp"
+                                    class="img-fluid w-100 object-fit-cover" style="height: 200px;" alt="Gros Morne">
+                            </a>
+                        </div>
+
+                        <div class="col-6 position-relative destination-card" data-aos="fade-up">
+                            <a href="#" class="d-block overflow-hidden">
+                                <div class="destination-label position-absolute p-3 text-white w-100"
+                                    style=" bottom: 0;">
+                                    Whale Watching
+                                </div>
+                                <img src="/imge/whale-watching-thumbnail.webp"
+                                    class="img-fluid w-100 object-fit-cover" style="height: 200px;" alt="St. John's">
+                            </a>
+                        </div>
+
+                        <div class="col-6 position-relative destination-card" data-aos="fade-up">
+                            <a href="#" class="d-block overflow-hidden">
+                                <div class="destination-label position-absolute p-3 text-white w-100"
+                                    style=" bottom: 0; ">
+                                    Hiking and Walking
+                                </div>
+                                <img src="/imge/hiking-and-walking-thumbnail.webp"
+                                    class="img-fluid w-100 object-fit-cover" style="height: 200px;" alt="Terra Nova">
+                            </a>
+                        </div>
+
+                        <div class="col-6 position-relative destination-card" data-aos="fade-up">
+                            <a href="#" class="d-block overflow-hidden">
+                                <div class="destination-label position-absolute p-3 text-white w-100"
+                                    style=" bottom: 0;">
+                                    Bed Watching
+                                </div>
+                                <img src="/imge/birdwatching-thumbnail.webp"
+                                    class="img-fluid w-100 object-fit-cover" style="height: 200px;"
+                                    alt="Torngat Mountains">
+                            </a>
+                        </div>
+
+
+                        <div class="col-6 position-relative destination-card" data-aos="fade-up">
+                            <a href="#" class="d-block overflow-hidden">
+                                <div class="destination-label position-absolute p-3 text-white w-100"
+                                    style=" bottom: 0; ">
+                                    Living Heritage
+                                </div>
+                                <img src="/imge/living-heritage-thumbnail.webp"
+                                    class="img-fluid w-100 object-fit-cover" style="height: 200px;" alt="Terra Nova">
+                            </a>
+                        </div>
+
+                        <div class="col-6 position-relative destination-card" data-aos="fade-up">
+                            <a href="#" class="d-block overflow-hidden">
+                                <div class="destination-label position-absolute p-3 text-white w-100"
+                                    style=" bottom: 0;">
+                                    Festivals and Events
+                                </div>
+                                <img src="/imge/festivals-and-events-thumbnail.webp"
+                                    class="img-fluid w-100 object-fit-cover" style="height: 200px;"
+                                    alt="Torngat Mountains">
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+
+
+            </div>
+        </section>
+
+        <section class="container-fluid my-5 bg-white" data-aos="fade-up">
+            <div class="position-relative overflow-hidden rounded-1">
+
+                <img src="/Rectangle-3.svg" class="w-100 d-block img-fluid" alt="Winter Sports"
+                    style="min-height: 300px; object-fit: cover;">
+
+
+                <div class="position-absolute bottom-0 start-0 p-3 p-md-1">
+                    <a href="#" class="btn btn-primary" style="background-color: #471ac5;">
+                        Explore Flight and Ferries
+                        <i class="bi bi-chevron-left"></i>
+                    </a>
+                </div>
+
+                <div class="position-absolute bottom-0 end-0">
+                    <a href="#" class="btn btn-primary px-4 py-3 d-flex align-items-center gap-2 rounded-0 border-0"
+                        style="background-color: #cc7109;">
+                        Learn about icebergs,puffins, and whales
+                        <i class="bi bi-chevron-right"></i>
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="container-fluid my-5 bg-white" data-aos="fade-up">
+            <div class="position-relative overflow-hidden rounded-1">
+
+                <img src="/travel-stories-marquee.webp" class="w-100 d-block img-fluid" alt="Winter Sports"
+                    style="min-height: 300px; object-fit: cover;">
+
+
+                <div class="position-absolute bottom-0 start-0 p-3 p-md-1">
+                    <h2 class=" item display-6 mb-0  py-5 p-4 fs6 p-md-5 text-white text-bold"><strong> FIND YOUR SELF
+                            HERE <br> Travel Stories </strong> </h2>
+                </div>
+
+            </div>
+        </section>
+
+
+        <div class="row justify-content-center mb-2">
+            <div class="col-lg-8">
+                <h2 class="py-5 fs-6">
+                    <strong> <span class="text-secondary fw-normal fs-6">Every trip you take leaves you with at least
+                            one story. Some are funny, some touching, and some are full of practical advice. We’ve
+                            curated travel stories written by, and about, Newfoundland and Labrador including lists,
+                            how-tos, and tips to take you behind the scenes, or give you a little nudge in the right
+                            direction</span></strong>
+                </h2>
+            </div>
+        </div>
+
+
+        <section class="container-fluid my-5 bg-white" data-aos="fade-up">
+            <div class="position-relative overflow-hidden rounded-1">
+
+                <img src="/travellers-photos-marquee.webp" class="w-100 d-block img-fluid" alt="Winter Sports"
+                    style="min-height: 300px; object-fit: cover;">
+
+
+                <div class="position-absolute bottom-0 start-0 p-3 p-md-1">
+                    <h2 class=" item display-6 mb-0  py-5 p-4 fs6 p-md-5 text-white text-bold"><strong> Picture Yourself
+                            <br> #ExploreNL </strong> </h2>
+                </div>
+
+            </div>
+
+            <div class="row justify-content-center mb-2">
+                <div class="col-lg-8">
+                    <h2 class="py-5 fs-6">
+                        <strong> <span class="text-secondary fw-normal fs-6"> Just a few of the images shared by those
+                                exploring Newfoundland and Labrador. To view all of the photos, please visit our
+                                Travellers' Photo page. And tag your own photos with #ExploreNL so that we can enjoy all
+                                the wonderful things you find on your journey.</span></strong>
+                    </h2>
+                </div>
+            </div>
+
+        </section>
+
+        <footer class=" text-dark pt-5 pb-4">
+  <div class="container text-center text-md-start">
+    <div class="row text-center text-md-start">
+
+      <div class="col-md-3 col-lg-3 col-xl-3 mx-auto mt-3">
+        <h5 class="text-uppercase mb-4 font-weight-bold text-warning">Newfoundland</h5>
+        <p>Exploring the hidden gems of the world, one sunset at a time. Join our community of travelers and find your next escape.</p>
+      </div>
+
+      <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mt-3">
+        <h6 class="text-uppercase mb-4 font-weight-bold">Destinations</h6>
+        <p><a href="#" class="text-dark text-decoration-none">Tropical Islands</a></p>
+        <p><a href="#" class="text-dark text-decoration-none">Mountain Retreats</a></p>
+        <p><a href="#" class="text-dark text-decoration-none">City Breaks</a></p>
+      </div>
+
+      <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mt-3">
+        <h6 class="text-uppercase mb-4 font-weight-bold">Useful links</h6>
+        <p><a href="#" class="text-dark text-decoration-none">Travel Insurance</a></p>
+        <p><a href="#" class="text-dark text-decoration-none">Packing Tips</a></p>
+        <p><a href="#" class="text-dark text-decoration-none">Contact Us</a></p>
+      </div>
+
+      <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mt-3">
+        <h6 class="text-uppercase mb-4 font-weight-bold">Contact</h6> 
+        <p><i class="fas fa-home mr-3"></i> 123 Paradise Lane, FL</p>
+        <p><i class="fas fa-envelope mr-3"></i> hello@vacation.com</p>
+        <p><i class="fas fa-phone mr-3"></i> +01 234 567 89</p>
+      </div>
+    </div>
+
+    <hr class="mb-4">
+
+    <div class="row align-items-center">
+      <div class="col-md-7 col-lg-8">
+        <p>© 2026 Copyright: <strong>VacationVibes</strong></p>
+      </div>
+
+      <div class="col-md-5 col-lg-4">
+        <div class="text-center text-md-end">
+          <ul class="list-unstyled list-inline">
+            <li class="list-inline-item">
+              <a href="#" class="btn-floating btn-sm text-light" style="font-size: 23px;"><i class="fab fa-facebook"></i></a>
+            </li>
+            <li class="list-inline-item">
+              <a href="#" class="btn-floating btn-sm text-light" style="font-size: 23px;"><i class="fab fa-instagram"></i></a>
+            </li>
+            <li class="list-inline-item">
+              <a href="#" class="btn-floating btn-sm text-light" style="font-size: 23px;"><i class="fab fa-twitter"></i></a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+        
+
+    </footer>
+    </section>
+    </section>
+    </section>
+
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous">
+        </script>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script>
+        AOS.init();
+    </script>
+
+</body>
+
+</html>
